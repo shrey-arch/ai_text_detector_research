@@ -1,0 +1,4 @@
+detector_a,detector_b,disagreements,percentage
+Linguistic,TFIDF_LR,2061,25.7625
+Linguistic,TFIDF_SVM,2073,25.912499999999998
+TFIDF_LR,TFIDF_SVM,306,3.8249999999999997

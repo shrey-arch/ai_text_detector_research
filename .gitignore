@@ -1,0 +1,126 @@
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ============================================================
+# Virtual environments
+# ============================================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# Jupyter / IPython
+# ============================================================
+
+.ipynb_checkpoints/
+
+# ============================================================
+# IDE / Editor files
+# ============================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================================
+# Operating system files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# Logs / temporary files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+
+# ============================================================
+# Python / tool caches
+# ============================================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# ============================================================
+# Streamlit
+# ============================================================
+
+.streamlit/secrets.toml
+
+# ============================================================
+# Local experiment / temporary files
+# ============================================================
+
+*.bak
+*.backup
+*.old
+
+# ============================================================
+# OS / editor generated files
+# ============================================================
+
+*.lnk
+
+# ============================================================
+# Local research datasets
+# ============================================================
+
+data/*.csv
+
+# Keep dataset documentation if added later
+!data/README.md
+
+# ============================================================
+# Locally generated trained models
+# ============================================================
+
+models/*.joblib
+
+# Keep model documentation if added later
+!models/README.md
+
+# ============================================================
+# Large generated research artifacts
+# ============================================================
+
+results/detector_predictions.csv
+results/detector_predictions_analyzed.csv
+results/disagreement_groups_with_features.csv
+
+results/tfidf_feature_importance.csv
+results/tfidf_svm_feature_importance.csv
+
+results/lexical_features.csv
+results/syntactic_features.csv
+
+results/burstiness_features_10k.csv
+results/entropy_features_10k.csv
+results/perplexity_features_10k.csv

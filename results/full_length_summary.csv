@@ -1,0 +1,3 @@
+source,count,mean_words,median_words,max_words
+human,1028146,406.33538427421786,190.0,71543
+ai,364376,387.0033070235142,305.0,1024

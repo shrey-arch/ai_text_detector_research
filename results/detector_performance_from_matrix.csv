@@ -1,0 +1,4 @@
+detector,accuracy,correct,incorrect
+Linguistic,0.74925,5994,2006
+TFIDF_LR,0.893375,7147,853
+TFIDF_SVM,0.900125,7201,799

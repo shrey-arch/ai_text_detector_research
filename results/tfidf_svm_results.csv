@@ -1,0 +1,2 @@
+model,dataset,accuracy,precision,recall,f1,roc_auc,features
+TF-IDF + Linear SVM,length_controlled,0.900125,0.8917992656058752,0.91075,0.9011750154607298,0.9657279687499999,100000

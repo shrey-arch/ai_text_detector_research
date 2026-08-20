@@ -1,0 +1,2 @@
+model,dataset,accuracy,precision,recall,f1,roc_auc,features
+TF-IDF + Logistic Regression,length_controlled,0.893375,0.8801642908915197,0.91075,0.8951959700208871,0.9613795937499999,100000

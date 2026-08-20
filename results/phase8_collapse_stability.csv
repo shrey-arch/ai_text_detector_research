@@ -1,0 +1,11 @@
+seed,detector,collapse_requested_level,collapse_actual_edit_percentage,detection_rate
+13,lr_ai_detection_rate,0.3,29.810203785666875,0.489
+13,svm_ai_detection_rate,0.3,29.810203785666875,0.41
+21,lr_ai_detection_rate,0.3,29.810203785666875,0.481
+21,svm_ai_detection_rate,0.3,29.810203785666875,0.373
+42,lr_ai_detection_rate,0.3,29.810203785666875,0.482
+42,svm_ai_detection_rate,0.3,29.810203785666875,0.402
+77,lr_ai_detection_rate,0.4,39.34724585396977,0.237
+77,svm_ai_detection_rate,0.3,29.810203785666875,0.425
+123,lr_ai_detection_rate,0.3,29.810203785666875,0.49
+123,svm_ai_detection_rate,0.3,29.810203785666875,0.39

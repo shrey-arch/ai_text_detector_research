@@ -1,0 +1,5 @@
+detector,true_human_pred_human,true_human_pred_ai,true_ai_pred_human,true_ai_pred_ai
+TF-IDF Logistic Regression,93,7,3,97
+TF-IDF Linear SVM,100,0,0,100
+Linguistic Detector,10,90,1,99
+Panel,93,7,0,100

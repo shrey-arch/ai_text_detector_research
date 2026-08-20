@@ -1,0 +1,15 @@
+phase,category,finding,evidence,evidence_strength,evidence_score
+Phase 5,Detector disagreement,Detector disagreement is substantial.,22.20% of test texts produced disagreement among the three detectors.,Strong,3.0
+Phase 5,Detector complementarity,TF-IDF detectors disagree much less with each other than with the linguistic detector.,LR vs SVM disagreement = 3.82%; linguistic vs LR = 25.76%; linguistic vs SVM = 25.91%.,Strong,3.0
+Phase 6,Detection collapse,Logistic Regression first falls below 50% detection at the first measured level below 50%.,Requested level = 0.30; actual edit = 29.81%; detection = 0.482.,Strong,3.0
+Phase 6,Detection collapse,Linear SVM first falls below 50% detection at the first measured level below 50%.,Requested level = 0.30; actual edit = 29.81%; detection = 0.402.,Strong,3.0
+Phase 6,Detection collapse,Linguistic detector first falls below 50% detection at the first measured level below 50%.,Requested level = 0.40; actual edit = 39.35%; detection = 0.465.,Strong,3.0
+Phase 7,Feature evidence,Several linguistic features emerge as strong research candidates.,"Tier 1 candidates include: stopword_ratio, word_length_std, auxiliary_ratio, object_ratio, preposition_ratio.",Moderate-Strong,2.5
+Phase 8,Multi-seed robustness,Humanization-related detector degradation remains stable across five random seeds.,Five independent train/test splits reproduced the progressive detection decline.,Strong,3.0
+Phase 8,Collapse stability,lr_ai_detection_rate collapse point is stable across seeds.,Mean = 31.72%; median = 29.81%; SD = 4.27%; modal level = 0.30 (80% of seeds).,Strong,3.0
+Phase 8,Collapse stability,svm_ai_detection_rate collapse point is stable across seeds.,Mean = 29.81%; median = 29.81%; SD = 0.00%; modal level = 0.30 (100% of seeds).,Strong,3.0
+Phase 8,Feature-ranking robustness,Multiple Phase 7 candidate features remain in the top-15 rankings across all five seeds.,"Stable Phase 7 candidates: avg_dependency_depth, avg_word_length, preposition_ratio, repetition_ratio, stopword_ratio, auxiliary_ratio, type_token_ratio.",Strong,3.0
+Phase 8,Sensitivity analysis,linguistic collapse location changes only within the measured 30–40% region under alternative thresholds.,Minimum = 9.85%; maximum = 39.35%; range = 29.49 percentage points.,Moderate,2.0
+Phase 8,Sensitivity analysis,lr collapse location changes only within the measured 30–40% region under alternative thresholds.,Minimum = 29.81%; maximum = 39.35%; range = 9.54 percentage points.,Moderate,2.0
+Phase 8,Sensitivity analysis,svm collapse location changes only within the measured 30–40% region under alternative thresholds.,Minimum = 29.81%; maximum = 39.35%; range = 9.54 percentage points.,Moderate,2.0
+Phase 8,Feature direction stability,Several feature trajectories maintain the same direction across all five humanization levels.,"Examples: repetition_ratio, type_token_ratio, subordinator_ratio, punctuation_density, auxiliary_ratio, number_ratio, subject_ratio, avg_dependency_depth, proper_noun_ratio, uppercase_density.",Strong,3.0

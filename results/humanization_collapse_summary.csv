@@ -1,0 +1,4 @@
+detector,collapse_definition,requested_level,actual_edit_percentage,detection_rate
+linguistic_ai_detection_rate,first measured point below 50% AI detection,0.4,39.34724585396977,0.465
+lr_ai_detection_rate,first measured point below 50% AI detection,0.3,29.810203785666875,0.482
+svm_ai_detection_rate,first measured point below 50% AI detection,0.3,29.810203785666875,0.402

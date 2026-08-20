@@ -1,0 +1,12 @@
+figure,description
+Figure 1,Detector performance under progressive humanization
+Figure 2,Feature-detector relationship heatmap
+Figure 3,Research evidence ranking
+Figure 4a,Stopword ratio trajectory
+Figure 4b,Word length standard deviation trajectory
+Figure 4c,Noun ratio trajectory
+Figure 4d,Repetition ratio trajectory
+Figure 4e,Type-token ratio trajectory
+Figure 4f,Auxiliary ratio trajectory
+Figure 5,Mean detector degradation
+Figure 6,Detector disagreement range

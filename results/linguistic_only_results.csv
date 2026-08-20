@@ -1,0 +1,2 @@
+model,feature_count,accuracy,precision,recall,f1,roc_auc
+linguistic_only,30,0.74925,0.7386309238870273,0.7715,0.7547077525067254,0.822946125

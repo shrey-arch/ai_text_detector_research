@@ -1,0 +1,4 @@
+detector,collapse_requested_level,seed_count,proportion_of_seeds
+lr_ai_detection_rate,0.3,4,0.8
+lr_ai_detection_rate,0.4,1,0.2
+svm_ai_detection_rate,0.3,5,1.0
